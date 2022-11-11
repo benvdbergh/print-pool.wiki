@@ -24,10 +24,15 @@ Apps:
 
 ## Database models
 User:
+```mermaid
+classDiagram
+User : 
+
+```
 
 Printer: 
 
 ## Front-end:
 ### Views
 Main view : map with nearby creaters (small overview of available machinery and projects)
-Creator profile : 
+Creator profile : detailed tool description, projects, reviews 

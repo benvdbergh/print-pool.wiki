@@ -1,3 +1,4 @@
+## Hosting environment & interfaces
 ```mermaid
 erDiagram
     BACKEND ||--|| DATABASE : django-db-models
@@ -15,3 +16,18 @@ erDiagram
         host linode
     }
 ```
+
+## Back-end: Django application
+Apps: 
+  - API
+  - 
+
+## Database models
+User:
+
+Printer: 
+
+## Front-end:
+### Views
+Main view : map with nearby creaters (small overview of available machinery and projects)
+Creator profile : 
